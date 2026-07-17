@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gwangsan is an AI-assisted content research and production support tool using public YouTube metadata.">
+  <title>AI Content Mining OS — Gwangsan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="brand" href="index.html">AI Content Mining OS — Gwangsan</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#api">API Usage</a>
+        <a href="#diagrams">Diagrams</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <p class="eyebrow">CONTENT RESEARCH &amp; PRODUCTION SUPPORT</p>
+      <h1>Discover verifiable YouTube content ideas and turn them into production-ready plans.</h1>
+      <p>
+        Gwangsan is a private creator tool that uses public YouTube metadata to support
+        topic discovery, source verification, recommendation ranking, and production planning.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Gwangsan</h2>
+      <p class="lead">
+        Gwangsan is an AI-assisted content research and production support application.
+        It retrieves publicly available video metadata through the YouTube Data API,
+        removes duplicate candidates, verifies usable sources, and provides topic,
+        hook, script-outline, and source-search guidance. The final topic selection
+        and all production decisions are made by the user.
+      </p>
+    </section>
+
+    <section id="features">
+      <h2>Main Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Topic Discovery</h3>
+          <p>Searches relevant public videos and identifies production-ready content candidates.</p>
+        </article>
+        <article class="card">
+          <h3>Evidence Review</h3>
+          <p>Checks titles, channels, source availability, duplication, and supporting context.</p>
+        </article>
+        <article class="card">
+          <h3>Production Guidance</h3>
+          <p>Generates hooks, script outlines, scene plans, and source-search keywords.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="api">
+      <h2>How YouTube Data Is Used</h2>
+      <div class="notice">
+        The application requests only publicly available YouTube video metadata,
+        such as video titles, channel names, identifiers, publication information,
+        and public statistics when available. It does not upload, modify, or delete
+        YouTube content and does not require access to a user's private YouTube account.
+      </div>
+    </section>
+
+    <section id="diagrams">
+      <h2>System Architecture</h2>
+      <div class="diagram">
+        <img src="assets/architecture.png" alt="Gwangsan system architecture diagram">
+      </div>
+
+      <h2 style="margin-top:42px;">User Flow</h2>
+      <div class="diagram">
+        <img src="assets/user-flow.png" alt="Gwangsan user flow diagram">
+      </div>
+    </section>
+
+    <section>
+      <h2>한국어 설명</h2>
+      <p class="lead">
+        광산은 유튜브 콘텐츠 제작자를 위한 AI 기반 소재 발굴 및 제작 지원 프로그램입니다.
+        YouTube Data API를 통해 공개 영상 메타데이터를 조회하고, 중복 제거와 근거 검증을 거쳐
+        제작 가능한 주제, 훅, 대본 구성, 소스 검색 가이드를 제공합니다.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Operator: Gold Rush Media<br>
+        Email: <a href="mailto:levgony@example.com">levgony@example.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="inner">
+      © 2026 Gold Rush Media. All rights reserved.
+      · <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>

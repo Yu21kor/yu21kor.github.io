@@ -1,0 +1,12 @@
+업로드 전 필수 수정
+
+1. index.html에서 YOUR_EMAIL@example.com을 실제 이메일로 변경
+2. privacy.html에서 YOUR_EMAIL@example.com을 실제 이메일로 변경
+3. 아래 파일과 폴더를 GitHub 저장소 최상위(root)에 업로드
+   - index.html
+   - privacy.html
+   - styles.css
+   - assets 폴더
+4. GitHub 저장소 Settings → Pages
+5. Source: Deploy from a branch
+6. Branch: main / (root) → Save
